@@ -1,0 +1,25 @@
+/* Global Styles */
+body {
+    font-family: "Jost", Arial, Helvetica, sans-serif;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+}
+
+#rootWrapper {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#title {
+    font-size: 2.4rem;
+    text-decoration: underline;
+}
+
+#drawingImageWrapper {
+    width: 80rem;
+    height: 45rem;
+}
